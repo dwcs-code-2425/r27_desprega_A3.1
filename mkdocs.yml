@@ -1,0 +1,38 @@
+
+site_name: Despregamento de aplicacións web con Docker
+site_description: Material didáctico para o despregamento de aplicacións web Java
+site_author: Material didáctico
+
+theme:
+  name: material
+  language: gl
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Inicio: index.md
+  - 1. Coñecemento da aplicación: 01-aplicacion/index.md
+  - 2. Estrutura do proxecto Maven: 02-maven/index.md
+  - 3. Arquitectura MVC: 03-mvc/index.md
+  - 4. Configuración de Tomcat: 04-tomcat/index.md
+  - 5. Despregamento con Docker:
+    - Introdución: 05-docker/index.md
+    - 5.1. Creación do contedor MySQL: 05-docker/01-mysql/index.md
+    - 5.2. Creación do contedor Tomcat: 05-docker/02-tomcat/index.md
+    - 5.3. Comunicación entre contedores: 05-docker/03-comunicacion/index.md
+    - 5.4. Comprobación do despregamento: 05-docker/04-despre-gamento/index.md
+  
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - attr_list
+  - toc:
+      permalink: true
