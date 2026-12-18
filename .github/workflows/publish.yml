@@ -24,6 +24,11 @@ jobs:
         with:
           python-version: 3.x
 
+      - name: Instalar bibliotecas necesarias para PDF
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libpango-1.0-0 libharfbuzz0b libpangoft2-1.0-0 libharfbuzz-subset0
+
       - name: Instalar dependencias
         run: pip install -r requirements.txt
 

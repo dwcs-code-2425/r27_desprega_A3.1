@@ -28,6 +28,12 @@ nav:
     - 5.4. Comprobación do despregamento: 05-docker/04-despre-gamento/index.md
   
 
+plugins:
+  - search
+  - with-pdf:
+      output_path: pdf/libro.pdf
+
+
 markdown_extensions:
   - admonition
   - pymdownx.details
