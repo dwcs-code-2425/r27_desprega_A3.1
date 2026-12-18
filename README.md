@@ -1,5 +1,5 @@
 
-# Despregamento de aplicacións web con Docker
+# Despregamento de aplicacións web con Tomcat e Docker
 
 Material didáctico para aprender a despregar aplicacións web Java nun contorno de contedores Docker.
 

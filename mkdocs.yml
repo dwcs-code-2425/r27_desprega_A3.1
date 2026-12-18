@@ -1,5 +1,5 @@
 
-site_name: Despregamento de aplicacións web con Docker
+site_name: Actividade 3.1: Despregamento de aplicacións web con Tomcat e Docker
 site_description: Material didáctico para o despregamento de aplicacións web Java
 site_author: María Fernández
 
@@ -34,6 +34,7 @@ plugins:
   - with-pdf:
       author: "María Fernández"
       output_path: pdf/libro.pdf
+      cover_title: "Despregamento de aplicacións web con Tomcat e Docker"
 
 
 markdown_extensions:
