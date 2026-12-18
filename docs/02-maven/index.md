@@ -196,3 +196,43 @@ O ficheiro WAR (*Web Application Archive*) contén a aplicación web preparada p
 **Importante:** o ficheiro WAR será o que copiaremos ao contedor Tomcat para realizar o despregamento da aplicación.
 </aside>
 
+
+### Inspección do ficheiro WAR
+
+Un ficheiro `.war` (*Web Application Archive*) é un paquete que contén os ficheiros necesarios para despregar unha aplicación web nun servidor como Tomcat.
+
+Aínda que ten unha extensión diferente, utiliza o formato ZIP, polo que podemos examinar o seu contido con ferramentas como **7-Zip** ou **WinRAR**.
+
+Para inspeccionalo:
+
+1. Localiza o ficheiro `inventario-web.war` xerado por Maven, normalmente dentro do cartafol `target/`.
+2. Abre o ficheiro con 7-Zip ou WinRAR.
+3. Explora os cartafoles e ficheiros que contén.
+
+Unha estrutura habitual dun ficheiro WAR é a seguinte:
+
+```text
+inventario-web.war
+├── META-INF/
+│   └── MANIFEST.MF
+├── WEB-INF/
+│   ├── web.xml
+│   ├── classes/
+│   └── lib/
+    └── vistas/
+├── css/
+├── js/
+└── index.jsp
+```
+
+**Elementos importantes:**
+
+- `META-INF/MANIFEST.MF`: contén metadatos do paquete.
+- `WEB-INF/web.xml`: descriptor de despregamento da aplicación web, se está incluído.
+- `WEB-INF/classes/`: contén as clases Java compiladas e outros recursos da aplicación.
+- `WEB-INF/lib/`: contén as bibliotecas externas necesarias para executar a aplicación.
+- Os ficheiros JSP, CSS, JavaScript e as imaxes poden atoparse noutros cartafoles do paquete.
+
+**Importante:** os ficheiros `.java` non adoitan incluírse no WAR. Normalmente inclúe as clases compiladas (`.class`).
+
+

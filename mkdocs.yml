@@ -1,5 +1,5 @@
 
-site_name: Actividade 3.1: Despregamento de aplicacións web con Tomcat e Docker
+site_name: "Actividade 3.1: Despregamento de aplicacións web con Tomcat e Docker"
 site_description: Material didáctico para o despregamento de aplicacións web Java
 site_author: María Fernández
 
@@ -27,6 +27,8 @@ nav:
     - 5.2. Creación do contedor Tomcat: 05-docker/02-tomcat/index.md
     - 5.3. Comunicación entre contedores: 05-docker/03-comunicacion/index.md
     - 5.4. Comprobación do despregamento: 05-docker/04-despre-gamento/index.md
+  - 6. Diagnostico de problemas: 06-diagnostico/index.md
+  # - 7. Solución de incidencia: 07-solucion-incidencia/index.md
   
 
 plugins:

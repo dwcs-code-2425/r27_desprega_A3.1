@@ -1,0 +1,11 @@
+a.ligazon-destacada {
+    background-color: #fff2a8;
+    padding: 2px 5px;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+a.ligazon-destacada:hover {
+    background-color: #ffe066;
+    text-decoration: underline;
+}

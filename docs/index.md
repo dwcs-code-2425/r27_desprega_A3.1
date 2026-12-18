@@ -20,11 +20,32 @@ Para realizar esta práctica utilizaremos unha aplicación web de xestión de pr
 
 O código fonte da aplicación está dispoñible nun repositorio público de GitHub:
 
-- **Repositorio utilizado nesta práctica:** [r27_inventario-productos-web](https://github.com/dwcs-code-2425/r27_inventario-productos-web)
+- **Repositorio utilizado nesta práctica:** [r27_inventario-productos-web](https://github.com/dwcs-code-2425/r27_inventario-productos-web){ .ligazon-destacada }
 
 Este repositorio é un *fork* do proxecto orixinal:
 
 - **Repositorio orixinal:** [inventario-productos-web](https://github.com/Javier-ing/inventario-productos-web)
+
+
+# Operacións coa aplicación de inventario
+
+A aplicación permite realizar as operacións básicas de xestión dos produtos: consultar a listaxe, engadir novos produtos, modificar os seus datos e eliminar aqueles que xa non sexan necesarios.
+
+
+
+# Operacións coa aplicación de inventario
+
+A aplicación permite consultar, engadir, editar e eliminar produtos.
+
+| Listaxe de produtos | Engadir un produto |
+|:---:|:---:|
+| ![Listaxe de produtos](images/01_app_listado.png) | ![Engadir produto](images/01_app_registrar_nuevo.png) |
+| *Consulta dos produtos almacenados.* | *Rexistro dun novo produto.* |
+
+| Editar un produto | Eliminar un produto |
+|:---:|:---:|
+| ![Editar produto](images/01_app_editar.png) | ![Eliminar produto](images/01_app_eliminar.png) |
+| *Modificación dos datos dun produto.* | *Eliminación dun produto existente.* |
 
 
 
