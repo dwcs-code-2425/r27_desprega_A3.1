@@ -37,6 +37,7 @@ plugins:
   - search
   - with-pdf:
       author: "María Fernández"
+      copyright: "Material didáctico"
       output_path: pdf/libro.pdf
       cover_title: "Despregamento de aplicacións web con Tomcat e Docker"
       cover_subtitle: "Actividade 3.1"

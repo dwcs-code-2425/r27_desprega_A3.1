@@ -42,6 +42,30 @@ Executar o seguinte comando para crear un contedor a partir da imaxe:
 docker run -d --name tomcat-daw-alumno -p 8080:8080 tomcat-daw:1.0
 ```
 
+
+!!! danger "IMPORTANTE: personaliza o nome do contedor"
+
+    Antes de executar os comandos desta práctica, substitúe `alumno` polo teu nome ou identificador, utilizando preferentemente o teu nome en minúsculas e sen espazos nin caracteres especiais.
+
+    **Exemplo:**
+
+    Se te chamas María Fernández, utiliza `mariafr`.
+
+    Así, onde apareza:
+
+    ```bash
+    docker run --name tomcat-alumno ...
+    ```
+
+    deberás escribir:
+
+    ```bash
+    docker run --name tomcat-mariafr ...
+    ```
+
+    **Lembra:** utiliza sempre o mesmo identificador en todos os comandos e nomes dos contedores desta práctica.
+
+
 Significado dos parámetros:
 
 - **`-d`:** executa o contedor en segundo plano.
