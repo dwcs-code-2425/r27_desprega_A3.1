@@ -79,7 +79,7 @@ Podemos abrir o cliente de MySQL desde o propio contedor mediante o seguinte com
 docker exec -it mysql-productos mysql -u root -p
 ```
 
-O sistema solicitará o contrasinal establecido ao crear o contedor: `admin123`.
+O sistema solicitará o contrasinal establecido ao crear o contedor: `admin123` (sen punto)
 
 Unha vez dentro do cliente de MySQL, podemos consultar as bases de datos existentes:
 
@@ -130,7 +130,7 @@ A continuación, abriremos o cliente de MySQL instalado dentro do contedor:
 docker exec -it mysql-productos mysql -u root -p
 ```
 
-O sistema solicitará o contrasinal do usuario `root` de MySQL, establecido ao crear o contedor: `admin123`.
+O sistema solicitará o contrasinal do usuario `root` de MySQL, establecido ao crear o contedor: `admin123` (sen punto).
 
 #### 3. Seleccionar a base de datos
 

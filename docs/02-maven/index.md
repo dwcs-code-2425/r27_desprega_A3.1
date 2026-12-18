@@ -81,7 +81,7 @@ Para poder compilar e empaquetar a aplicación web, necesitamos:
 
 - **JDK 21 ou superior:** proporciona o compilador e as ferramentas necesarias para desenvolver aplicacións Java.
 - **Apache Maven:** ferramenta que permite xestionar as dependencias e construír o proxecto.
-- **Visual Studio Code:** editor de código no que instalaremos as extensións necesarias para traballar con Java.
+- **Visual Studio Code:** editor de código no que abriremos o proxecto e editaremos o código fonte.
 
 ### 2.4.1. Comprobar e instalar Java (JDK 21 ou superior)
 
@@ -120,20 +120,7 @@ javac -version
 
 Os comandos deben mostrar a ruta do JDK e unha versión igual ou superior á 21.
 
-### 2.4.2. Instalar as extensións de Java en Visual Studio Code
-
-Para facilitar o desenvolvemento con Java, instalamos a extensión **Extension Pack for Java**.
-
-Pasos:
-
-1. Abrimos Visual Studio Code.
-2. Accedemos ao apartado de extensións.
-3. Buscamos `Extension Pack for Java`.
-4. Instalamos o paquete publicado por Microsoft.
-
-Este paquete incorpora varias extensións que facilitan a escritura, a comprobación e a execución de código Java.
-
-### 2.4.3. Instalar Apache Maven en Windows
+### 2.4.2. Instalar Apache Maven en Windows
 
 Maven é a ferramenta que utilizaremos para construír o proxecto e xerar o ficheiro `.war` que posteriormente despregaremos en Tomcat.
 
@@ -156,7 +143,7 @@ mvn -version
 
 O comando debe mostrar a versión de Maven e tamén a versión de Java que está utilizando.
 
-## 2.4.4. Comprobación final
+## 2.4.3. Comprobación final
 
 Antes de continuar, debemos verificar que as tres ferramentas están correctamente instaladas:
 

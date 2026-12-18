@@ -1,11 +1,16 @@
+
+
 a.ligazon-destacada {
-    background-color: #fff2a8;
-    padding: 2px 5px;
-    border-radius: 3px;
-    text-decoration: none;
+    background-color: #fff3b0;
+    color: #174ea6 !important;
+    padding: 5px 9px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: underline !important;
+    text-underline-offset: 3px;
 }
 
 a.ligazon-destacada:hover {
     background-color: #ffe066;
-    text-decoration: underline;
+    color: #0b2e59 !important;
 }

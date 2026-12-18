@@ -114,7 +114,7 @@ A imaxe `tomcat-daw:1.0` construíuse a partir de Ubuntu 24.04 e inclúe os segu
 | Ubuntu 24.04 | Sistema operativo base. |
 | OpenJDK 21 | Entorno necesario para executar aplicacións Java. |
 | Apache Tomcat 10 | Servidor de aplicacións web Java. |
-| Aplicación `hola` | Aplicación web de exemplo despregada en Tomcat. |
+| Aplicación `hola` | Aplicación web de exemplo despregada en Tomcat na UD1. |
 
 Tomcat está configurado para escoitar peticións HTTP no porto `8080`.
 
@@ -162,21 +162,4 @@ Na información mostrada deben aparecer os dous contedores:
 
 - `mysql-productos`
 - `tomcat-daw-alumno`
-
-### Como se comunicarán os contedores?
-
-Ao estar conectados á mesma rede Docker, Tomcat poderá localizar o servidor MySQL utilizando o alias `mysql` e o porto interno `3306`.
-
-Isto significa que, desde a aplicación Java, o servidor de base de datos non se identificará mediante `localhost`, senón mediante o nome ou alias do contedor na rede Docker.
-
-Por exemplo, a URL de conexión JDBC será:
-
-```text
-jdbc:mysql://mysql-productos:3306/inventario_db
-```
-
-!!! important "Comunicación entre contedores"
-
-    O porto `3316` publícase no equipo anfitrión para permitir conexións desde fóra de Docker. Para a comunicación entre os contedores da mesma rede utilízase o porto interno `3306`.
-
 

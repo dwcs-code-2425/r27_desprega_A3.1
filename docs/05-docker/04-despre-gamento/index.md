@@ -18,7 +18,7 @@ src/main/resources/db.properties
 Neste ficheiro atopamos a URL de conexión JDBC. Inicialmente, a configuración utiliza `localhost`:
 
 ```properties
-# db.url=jdbc:mysql://localhost:3306/inventario_db?useSSL=false&serverTimezone=Europe/Madrid&allowPublicKeyRetrieval=true
+# db.url=jdbc:mysql://localhost:3306/inventario_db?useSSL=false&serverTimezone=America/Bogota&allowPublicKeyRetrieval=true
 ```
 
 Esta configuración non é válida para a comunicación entre os nosos contedores, xa que `localhost` faría referencia ao propio contedor Tomcat, e non ao contedor MySQL.
@@ -34,6 +34,7 @@ db.url=jdbc:mysql://mysql:3306/inventario_db?useSSL=false&serverTimezone=Europe/
 - Substituímos `localhost` por `mysql`, que é o alias de rede asignado ao contedor MySQL.
 - Mantemos o porto interno `3306`, utilizado para a comunicación entre contedores.
 - Mantemos o nome da base de datos `inventario_db` e o resto dos parámetros de conexión.
+- Cambiamos o serverTimezone
 
 Gardamos os cambios no ficheiro.
 
@@ -85,25 +86,10 @@ Executamos desde o equipo anfitrión:
 docker exec -it tomcat-daw-alumno ls -l /var/lib/tomcat10/webapps/
 ```
 
-Poderemos atopar aplicacións como `ROOT`, `hola` ou `inventario-web`, dependendo dos despregamentos anteriores.
+Poderemos atopar aplicacións como `ROOT` e `hola`.
 
 Un arquivo WAR é un paquete que contén a aplicación web. Cando Tomcat o desprega, normalmente descomprime o seu contido e crea un directorio co mesmo nome.
 
-## 5.4.5. Substituír a versión anterior e copiar o novo WAR
-
-Se xa existe unha versión anterior de `inventario-web`, eliminamos o arquivo WAR anterior e o seu directorio descomprimido:
-
-```bash
-docker exec tomcat-daw-alumno rm -rf /var/lib/tomcat10/webapps/inventario-web /var/lib/tomcat10/webapps/inventario-web.war
-```
-
-**Importante:** este comando elimina unicamente a versión despregada de `inventario-web`. Non debemos modificar os directorios doutras aplicacións.
-
-Comprobamos o contido do directorio:
-
-```bash
-docker exec -it tomcat-daw-alumno ls -l /var/lib/tomcat10/webapps/
-```
 
 Agora, desde o directorio `target` do noso equipo, copiamos o novo arquivo ao contedor:
 
@@ -113,7 +99,7 @@ docker cp inventario-web.war tomcat-daw-alumno:/var/lib/tomcat10/webapps/
 
 O comando `docker cp` permite copiar ficheiros entre o equipo anfitrión e un contedor Docker.
 
-## 5.4.6. Comprobar o despregamento da aplicación
+## 5.4.5. Comprobar o despregamento da aplicación
 
 Volvemos consultar o contido do directorio `webapps`:
 
@@ -133,7 +119,7 @@ Debemos comprobar que non aparecen erros durante o despregamento da aplicación.
 
 Para deixar de visualizar os rexistros, prememos `Ctrl + C`. Isto non detén o contedor Tomcat.
 
-## 5.4.7. Acceder á aplicación desde o navegador
+## 5.4.6. Acceder á aplicación desde o navegador
 
 Se o porto 8080 do contedor está publicado no porto 8080 do equipo anfitrión, podemos acceder á aplicación mediante o seguinte enderezo:
 
