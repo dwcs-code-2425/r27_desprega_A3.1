@@ -15,7 +15,7 @@ theme:
     - search.highlight
     - content.code.copy
   extra_css:
-  - stylesheets/extra.css
+    - stylesheets/extra.css
 
 nav:
   - Inicio: index.md
