@@ -20,7 +20,7 @@ Para realizar esta práctica utilizaremos unha aplicación web de xestión de pr
 
 O código fonte da aplicación está dispoñible nun repositorio público de GitHub:
 
-- **Repositorio utilizado nesta práctica:** [r27_inventario-productos-web](https://github.com/dwcs-code-2425/r27_inventario-productos-web){ .ligazon-destacada }
+- **Repositorio utilizado nesta práctica:** [r27_inventario-productos-web](https://github.com/dwcs-code-2425/r27_inventario-productos-web){.ligazon-destacada }
 
 Este repositorio é un *fork* do proxecto orixinal:
 
