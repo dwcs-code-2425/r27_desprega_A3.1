@@ -1,11 +1,12 @@
 
 site_name: Despregamento de aplicacións web con Docker
 site_description: Material didáctico para o despregamento de aplicacións web Java
-site_author: Material didáctico
+site_author: María Fernández
 
 theme:
   name: material
   language: gl
+  custom_dir: overrides
   features:
     - navigation.sections
     - navigation.expand
@@ -31,6 +32,7 @@ nav:
 plugins:
   - search
   - with-pdf:
+      author: "María Fernández"
       output_path: pdf/libro.pdf
 
 
